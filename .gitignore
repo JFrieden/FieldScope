@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-wheel-metadata/
+*.log
+
+# virtualenv
+venv/
+.env/
+.env.*
+/env/
+/.venv/
+.Python
+pyvenv.cfg
+*/.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*~ 
+
+# OS
+.DS_Store
+Thumbs.db
+
+# FastAPI / Python env
+instance/
+*.sqlite3
+*.db
+
+# Node / React
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+.pnp.*
+.pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# React build
+frontend/build/
+frontend/.cache/
+frontend/dist/
+
+# logs
+logs/
+*.log
+
+# dotenv
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
